@@ -1,0 +1,6 @@
+# Local gemini-proof session artifacts
+.proof/
+
+# OS files
+.DS_Store
+Thumbs.db
